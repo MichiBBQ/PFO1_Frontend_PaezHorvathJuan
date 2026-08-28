@@ -17,7 +17,7 @@ https://pfo1paezhorvathjuan.vercel.app/
 
 ---
 
-## 🤖 Declaración de uso de IA
+## Declaración de uso de IA
 Durante el desarrollo de este proyecto se utilizó **Microsoft Copilot** como apoyo para:
 - Generar ejemplos de código HTML y CSS.  
 - Proponer buenas prácticas de diseño responsive.  
@@ -25,7 +25,7 @@ Durante el desarrollo de este proyecto se utilizó **Microsoft Copilot** como ap
 
 ---
 
-## 📂 Tecnologías utilizadas
+## Tecnologías utilizadas
 - HTML5  
 - CSS3 
 - GitHub
